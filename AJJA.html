@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AJJA - Gaming Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-box"></div>
+
+            <img src="https://media-lim1-1.cdn.whatsapp.net/v/t61.24694-24/677093008_1783827769625640_4392538790312040704_n.jpg?ccb=11-4&oh=01_Q5Aa4gEi6tKU9NE0oO6R1Fhqw9Xea1SV5j9HmkLvNG8x8ZX8LQ&oe=6A1CB405&_nc_sid=5e03e0&_nc_cat=107"
+                alt="Logo AJJA">
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Buscar teclados gamer...">
+            <button>Buscar</button>
+        </div>
+
+        <div class="nav-icons">
+
+            <button id="theme-toggle">
+                <span id="theme-icon" class="material-symbols-outlined">dark_mode</span>
+            </button>
+
+            <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="material-symbols-outlined">person</span>
+
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>Filtros</h2>
+
+            <div class="filter-group">
+
+                <h3>Categorías</h3>
+
+                <label><input type="checkbox"> Mecánicos</label>
+                <label><input type="checkbox"> RGB</label>
+                <label><input type="checkbox"> Wireless</label>
+                <label><input type="checkbox"> 60%</label>
+
+            </div>
+
+            <div class="filter-group">
+
+                <h3>Precio</h3>
+
+                <input type="range">
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main-content">
+
+            <!-- HERO -->
+            <section class="hero">
+
+                <img src="file:///C:/Users/USER/Downloads/WhatsApp%20Image%202026-05-22%20at%2023.02.52.jpeg">
+
+                <div class="hero-content">
+
+                    <h2>Perifericos</h2>
+
+                    <a href="#productos" class="explorar-btn">Explorar</a>
+
+                </div>
+
+            </section>
+
+            <!-- PRODUCTOS -->
+            <section id="productos" class="products">
+
+                <h2 class="products-title">Productos disponibles</h2>
+
+                <div class="products">
+
+                    <!-- PRODUCTO 1 -->
+                    <div class="product-card">
+
+                        <img src="file:///C:/Users/USER/Downloads/Gemini_Generated_Image_jm16upjm16upjm16.png">
+
+                        <div class="product-info">
+
+                            <h3>AJAZZ NK61 RGB:</h3>
+
+                            <p>Teclado Mecánico Compacto para Gaming y Escritura de Precisión</p>
+
+                            <span>S/ 160.99</span>
+
+                            <a href="https://wa.me/51943433555?text=Hola%20AJJA,%20quiero%20comprar%20el%20teclado%20AJAZZ%20NK61%20RGB"
+                                target="_blank">
+
+                                <button>Comprar</button>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PRODUCTO 2 -->
+                    <div class="product-card">
+
+                        <img src="file:///C:/Users/USER/Downloads/Gemini_Generated_Image_ss50nbss50nbss50.png">
+
+                        <div class="product-info">
+
+                            <h3>🎧 AJAZZ NK61 RGB Cableado</h3>
+
+                            <p>Teclado Mecánico Compacto con Switch Rojo y Retroiluminación Multicolor</p>
+
+                            <span>S/ 160.99</span>
+
+                            <a href="https://wa.me/51943433555?text=Hola%20AJJA,%20quiero%20comprar%20el%20teclado%20AJAZZ%20NK61%20RGB%20Cableado"
+                                target="_blank">
+
+                                <button>Comprar</button>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PRODUCTO 3 -->
+                    <div class="product-card">
+
+                        <img src="file:///C:/Users/USER/Downloads/Gemini_Generated_Image_dkfgezdkfgezdkfg.png">
+
+                        <div class="product-info">
+
+                            <h3>Teclado Mecánico AJAZZ NK61 RGB</h3>
+
+                            <p>61 Teclas, Iluminación Mixta, Diseño Gamer Premium</p>
+
+                            <span>S/ 160.99</span>
+
+                            <a href="https://wa.me/51943433555?text=Hola%20AJJA,%20quiero%20comprar%20el%20Teclado%20Mec%C3%A1nico%20AJAZZ%20NK61%20RGB"
+                                target="_blank">
+
+                                <button>Comprar</button>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 AJJA Gaming Store</p>
+        <p> Tiktok: @ajja_gaming</p>
+        
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="AJJA.js"></script>
+
+
+    <script>
+
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+
+        // Verificar si hay una preferencia guardada
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeIcon.innerText = 'light_mode';
+        } else {
+            document.body.classList.remove('dark-mode');
+            themeIcon.innerText = 'dark_mode';
+        }
+
+        // Cambiar tema y guardar preferencia
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.innerText = 'light_mode';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.innerText = 'dark_mode';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
